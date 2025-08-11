@@ -1,0 +1,88 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 6%; /* Black */
+    --foreground: 0 0% 98%; /* White */
+    
+    --card: 0 0% 10%; /* Dark Grey for cards */
+    --card-foreground: 0 0% 98%;
+    
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 98%;
+    
+    --primary: 336 78% 38%; /* #AC1754 */
+    --primary-foreground: 0 0% 98%;
+    
+    --secondary: 335 77% 56%; /* #E53888 */
+    --secondary-foreground: 0 0% 98%;
+    
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+    
+    --accent: 341 86% 70%; /* #F37199 */
+    --accent-foreground: 0 0% 10%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 343 89% 84%; /* #F7A8C4 */
+    
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 6%; /* Black */
+    --foreground: 0 0% 98%; /* White */
+    
+    --card: 0 0% 10%; /* Dark Grey for cards */
+    --card-foreground: 0 0% 98%;
+    
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 98%;
+    
+    --primary: 336 78% 38%; /* #AC1754 */
+    --primary-foreground: 0 0% 98%;
+    
+    --secondary: 335 77% 56%; /* #E53888 */
+    --secondary-foreground: 0 0% 98%;
+    
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+    
+    --accent: 341 86% 70%; /* #F37199 */
+    --accent-foreground: 0 0% 10%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 343 89% 84%; /* #F7A8C4 */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    overflow-x: hidden;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  body:has([data-sidebar-open=true]) {
+    overflow: hidden;
+  }
+}
